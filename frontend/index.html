@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeEase - Home Services</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>HomeEase<span>.</span></h1>
+            <p>Reliable help for your home.</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-tag">YOUR HOME, OUR CARE</span>
+                <h2>Home services made <span>easy.</span></h2>
+                <p>
+                    From everyday repairs to essential home services,
+                    find the right professional without the hassle.
+                </p>
+            </div>
+        </section>
+
+        <section class="booking-container">
+            <div class="booking-heading">
+                <span class="section-tag">GET STARTED</span>
+                <h2>What does your home need?</h2>
+                <p>Describe your problem and we'll help you find the right professional.</p>
+            </div>
+
+            <form id="booking-form">
+                <label for="customer-request">Describe the service you need</label>
+                <textarea
+                    id="customer-request"
+                    placeholder="For example: I need a plumber to fix a leaking tap..."
+                    required
+                ></textarea>
+
+                <label for="location">Service location</label>
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Enter your city (e.g. Ludhiana)"
+                    required
+                >
+
+                <button type="submit">Find Providers <span>→</span></button>
+            </form>
+
+            <div id="results"></div>
+            <section id="booking-history">
+            <h2>My Booking History</h2>
+            <button id="load-bookings-btn">Load My Bookings</button>
+            <div id="booking-history-results"></div>
+            </section>
+
+        </section>
+
+        <section class="services-section">
+            <h2>Help for every corner of your home</h2>
+            <p class="services-subtitle">Tell us what you need. We'll find professionals for you.</p>
+
+            <div class="services-grid">
+                <div class="service-item" onclick="selectService('Plumbing')">
+                    <span class="service-icon">🔧</span>
+                    <h3>Plumbing</h3>
+                    <p>Leaks, taps and pipe repairs</p>
+                </div>
+
+                <div class="service-item" onclick="selectService('Electrical')">
+                    <span class="service-icon">⚡</span>
+                    <h3>Electrical</h3>
+                    <p>Wiring and electrical repairs</p>
+                </div>
+
+                <div class="service-item" onclick="selectService('Cleaning')">
+                    <span class="service-icon">🧹</span>
+                    <h3>Cleaning</h3>
+                    <p>Keep your home fresh</p>
+                </div>
+
+                <div class="service-item" onclick="selectService('Repairs')">
+                    <span class="service-icon">🛠️</span>
+                    <h3>Repairs</h3>
+                    <p>Everyday home maintenance</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>HomeEase &copy; 2026 — Making home care simpler.</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
